@@ -19,7 +19,7 @@ public class DemoApplication {
                <html>
                  <body style="font-family: Arial, sans-serif; text-align: center; margin-top: 80px;">
                    <h1>Hello! My Java CI/CD App is Live</h1>
-                   <p>Version: 2.0</p>
+                   <p>Version: 4.0</p>
                  </body>
                </html>
                """;
